@@ -1,0 +1,1 @@
+package com.example.membership.model; public class User {public String id; public String name;}

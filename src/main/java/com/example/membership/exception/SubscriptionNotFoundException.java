@@ -1,0 +1,1 @@
+package com.example.membership.exception; public class SubscriptionNotFoundException extends RuntimeException {}

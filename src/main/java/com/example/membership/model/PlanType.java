@@ -1,0 +1,1 @@
+package com.example.membership.model; public enum PlanType {MONTHLY,QUARTERLY,YEARLY;}

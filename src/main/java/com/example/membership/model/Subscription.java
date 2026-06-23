@@ -1,0 +1,1 @@
+package com.example.membership.model; import java.time.*; public class Subscription {public String userId; public MembershipPlan plan; public MembershipTier tier; public LocalDate startDate; public LocalDate expiryDate; public SubscriptionStatus status;}

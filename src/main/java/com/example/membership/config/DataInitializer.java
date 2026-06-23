@@ -1,0 +1,1 @@
+package com.example.membership.config; public class DataInitializer {}

@@ -1,0 +1,1 @@
+package com.example.membership.model; public class MembershipPlan {public String id; public PlanType planType; public double price; public int durationDays;}

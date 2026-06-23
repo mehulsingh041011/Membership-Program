@@ -1,0 +1,1 @@
+package com.example.membership.model; public enum TierType {SILVER,GOLD,PLATINUM;}

@@ -1,0 +1,1 @@
+package com.example.membership.model; import java.util.*; public class MembershipTier {public TierType tierType; public List<String> benefits;}

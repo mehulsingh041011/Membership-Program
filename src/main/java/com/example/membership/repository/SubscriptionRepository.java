@@ -1,0 +1,1 @@
+package com.example.membership.repository; public interface SubscriptionRepository {}

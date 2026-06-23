@@ -1,0 +1,1 @@
+package com.example.membership.service; public interface MembershipService {}

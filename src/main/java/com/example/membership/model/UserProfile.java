@@ -1,0 +1,1 @@
+package com.example.membership.model; public class UserProfile {public int orderCount; public double monthlySpend; public String cohort;}
